@@ -9,6 +9,7 @@ A lightweight, borderless Windows desktop player for YouTube videos and web page
 - **Bookmarks panel** — a slim handle on the right edge holds bookmarks for the videos and pages you keep coming back to, plus a home button and a new-window button.
 - **Aspect-correct viewing** — YouTube windows lock to the video's real aspect ratio as soon as metadata arrives; web pages stay freely resizable.
 - **Autofill history** — idle windows suggest previously visited links as you type.
+- **Browser-style zoom** — on web pages, `Ctrl+scroll` or `Ctrl+=` / `Ctrl+-` / `Ctrl+0` zooms in, zooms out, or resets to 100%. The zoom for each page is remembered and restored when you open it again, including when navigating within the page. (Zoom does not apply to YouTube player windows.)
 - **Remembered sessions** — cookies, logins, and localStorage persist between launches, so signed-in web pages stay signed in.
 - **Automatic updates** — installed copies check this repository for a new release and prompt you to restart when one is available.
 
